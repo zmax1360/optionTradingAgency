@@ -1,0 +1,12 @@
+# CrewAI + OpenAI (LangChain)
+crewai>=0.76.0
+langchain-openai>=0.2.0
+langchain-core>=0.3.0
+
+# Data & indicators
+pandas>=2.0.0
+pandas-ta>=0.3.14b0
+yfinance>=0.2.40
+
+# Config
+python-dotenv>=1.0.0

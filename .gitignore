@@ -1,0 +1,64 @@
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Testing / typing / coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+hypothesis/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# JetBrains / VS Code (comment out if you intentionally version shared IDE config)
+.idea/
+.vscode/
+
+# CrewAI / tooling caches (if created under project)
+.crewai/
+*.db
+*.sqlite3
+
+# Generated run outputs (keep folder; track only .gitkeep)
+reports/*
+!reports/.gitkeep
